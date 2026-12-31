@@ -1,25 +1,26 @@
 # Netflix Catalog Tableau Dashboard
 
-An interactive Tableau dashboard exploring the Netflix catalog across content type, geography, maturity ratings, genres, and year-over-year additions, using a dark Netflix-inspired layout.
+An interactive Tableau dashboard (`1400×1000` px fixed layout, plus a `2200` px phone layout) analyzing `6,234` Netflix catalog records across `12` fields and `11` worksheets.
 
 ![Netflix Catalog Tableau Dashboard](NETFLIX_Dashboard.png)
 
-## Dashboard Overview
+## Dataset & Workbook Metrics
 
-Based on the current workbook view (`Type = Movie`, `Title = 3 Deewarein`), the dashboard combines header filters and title metadata with five visual panels:
+- **Records & Uniqueness**: `6,234` rows (`6,015` approx. unique titles, `2,119` directors, `4,511` cast values, `328` country strings, `373` `listed_in` combinations, `202` durations, and `65` release years)
+- **Content Split**: `4,265` Movies (`68.42%`) vs. `1,969` TV Shows (`31.58%`)
+- **Structure**: `1` dashboard (`Netflix`), `11` worksheets (`6` title/metadata lookups + `5` analytical views), and `1` color legend (`2` types)
+- **Map Scale**: Choropleth range from `1` to `2,032` titles per country
+- **Timeline Scope**: Area chart filtered across `13` addition years (`2008–2020`)[cite: 1, 2]
 
-- **Header & Title Inspector**: Filter controls for `Type` and `Title`, plus dynamic fields for `Rating`, `Release year`, `Duration`, `Date added`, `Genre`, and `Description`.
-- **Total Movies & TV Shows by Country**: Choropleth map highlighting catalog volume by country (peaking up to 2,032+ in the map scale).
-- **Ratings**: Vertical bar chart comparing counts across maturity ratings, led by `TV-MA` (2,027), `TV-14` (1,698), `TV-PG` (701), and `R` (508), with minor/null categories such as `Null` (10), `UR` (7), and `NC-17` (2).
-- **Movies & TV Shows Distribution**: Proportional bubble view showing `Movie` at 4,265 titles (68.42%) and `TV Show` at 1,969 titles (31.58%).
-- **Top 10 Genre**: Horizontal bar chart ranking leading categories, including `Documentaries` (299), `Stand-Up Comedy` (273), `Dramas, International Movies` (248), `Dramas, Independent Movies,...` (186), and `Comedies, Dramas, Internatio...` (174).
-- **Total Movies & TV Shows by Year**: Area trend by `Year of Date Added` showing growth accelerating after 2015 and peaking around 2019 before the edge of the dataset.
+## Dashboard Panels & Key Numbers
 
-## Key Takeaways
+- **Header & Title Inspector**: Dropdown filters for `Type` and `Title` (current view: `Movie` / `3 Deewarein`) driving `Rating`, `Release year`, `Duration`, `Date added`, `Genre`, and `Description`
+- **Total Movies & TV Shows by Country**: Dark-styled Mapbox/Tableau choropleth scaled `1–2,032`
+- **Ratings**: `14` extract rating groups led by `TV-MA` (`2,027`), `TV-14` (`1,698`), `TV-PG` (`701`), and `R` (`508`), down to `G` (`37`), `Null` (`10`), `UR` (`7`), and `NC-17` (`2`)
+- **Movies & TV Shows Distribution**: Proportional circles showing `4,265` (`68.42%`) Movies and `1,969` (`31.58%`) TV Shows
+- **Top 10 Genre**: Horizontal bar chart capped at `10` categories, led by `Documentaries` (`299`), `Stand-Up Comedy` (`273`), `Dramas, International Movies` (`248`), `Dramas, Independent Movies,...` (`186`), and `Comedies, Dramas, Internatio...` (`174`)
+- **Total Movies & TV Shows by Year**: Stacked/overlaid area trend across `2008–2020` peaking near `2019` (`2K+` Movies, under `1K` TV Shows)[cite: 1, 2]
 
-- **Catalog Mix**: Movies make up just over two-thirds of the tracked split (68.42% vs. 31.58% TV Shows).
-- **Audience Targeting**: Mature and teen-oriented ratings (`TV-MA` and `TV-14`) account for the bulk of the rating distribution.
-- **Format & Genre Concentration**: Non-fiction and stand-up formats (`Documentaries`, `Stand-Up Comedy`) sit at the top of the genre ranking alongside international dramas.
-- **Growth Window**: Additions rise sharply in the late 2010s, with the steepest visible surge occurring between 2016 and 2019.
+
 
 
