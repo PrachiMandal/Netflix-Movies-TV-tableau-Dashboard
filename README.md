@@ -2,7 +2,7 @@
 
 An interactive Tableau dashboard exploring the Netflix catalog across content type, geography, maturity ratings, genres, and year-over-year additions, using a dark Netflix-inspired layout.
 
-![Netflix Catalog Tableau Dashboard](NETFLIX Dashboard.png)
+![Netflix Catalog Tableau Dashboard](NETFLIX_Dashboard.png)
 
 ## Dashboard Overview
 
@@ -22,14 +22,4 @@ Based on the current workbook view (`Type = Movie`, `Title = 3 Deewarein`), the 
 - **Format & Genre Concentration**: Non-fiction and stand-up formats (`Documentaries`, `Stand-Up Comedy`) sit at the top of the genre ranking alongside international dramas.
 - **Growth Window**: Additions rise sharply in the late 2010s, with the steepest visible surge occurring between 2016 and 2019.
 
-## Repository Structure
 
-```text
-netflix-catalog-tableau-dashboard/
-├── README.md
-├── data/
-│   └── netflix_titles.csv          # Source dataset (add if permitted by license)
-├── tableau/
-│   └── netflix_dashboard.twbx      # Packaged Tableau workbook
-└── images/
-    └── dashboard_overview.png      # Exported dashboard screenshot
